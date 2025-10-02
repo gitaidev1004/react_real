@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "question": "How to use the app?",
+    "author": "Alice",
+    "content": "Ask and someone will answer.",
+    "answers": [
+      {
+        "id": 1,
+        "content": "Read docs",
+        "author": "Bob"
+      }
+    ]
+  }
+]

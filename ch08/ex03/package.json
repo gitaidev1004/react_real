@@ -1,0 +1,13 @@
+{
+  "name": "ex03-gtbank-full",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "concurrently "npm:start --workspace=server" "npm:dev --workspace=client"",
+    "start": "node server/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}

@@ -1,0 +1,4 @@
+.card { background: white; border-radius:8px; box-shadow: var(--elevation-1); padding: var(--spacing-md); }
+.card-header { font-weight:600; margin-bottom:8px; }
+.card-body { margin-bottom:12px; color: var(--color-neutral-700); }
+.card-footer { border-top:1px solid #eee; padding-top:8px; text-align:right; }

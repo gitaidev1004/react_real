@@ -1,0 +1,13 @@
+:root{ --bg:#f6f8fa; --card:#fff; --muted:#666; }
+body{ font-family: Inter, Roboto, system-ui, -apple-system; margin:0; background:var(--bg); color:#111 }
+.app{ max-width:800px; margin:40px auto; padding:24px; }
+header h1{ margin:0 0 6px 0 }
+.card{ background:var(--card); border-radius:8px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,.06) }
+.form-row{ display:flex; gap:8px; margin-bottom:12px }
+.input{ flex:1; padding:8px 10px; border:1px solid #ddd; border-radius:6px }
+.btn{ padding:8px 12px; border:none; background:#2274e1; color:#fff; border-radius:6px; cursor:pointer }
+.btn:disabled{ opacity:.6 }
+.todo-list{ margin-top:12px }
+.todo-item{ display:flex; justify-content:space-between; padding:10px; border-bottom:1px solid #f0f0f0 }
+.todo-item:last-child{ border-bottom:none }
+.small{ font-size:13px; color:var(--muted) }

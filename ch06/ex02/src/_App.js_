@@ -1,0 +1,25 @@
+import React from 'react';
+import { Routes, Route, Navigate } from 'react-router-dom';
+import Home from './pages/Home';
+import About from './pages/About';
+import NotFound from './pages/NotFound';
+import DashboardLayout from './pages/DashboardLayout';
+import Overview from './pages/Overview';
+import Reports from './pages/Reports';
+import ProductDetail from './pages/ProductDetail';
+
+export default function App(){
+  return (
+    <Routes>
+      <Route path="/" element={<Navigate to="/home" replace/>} />
+      <Route path="/home" element={<Home/>} />
+      <Route path="/about" element={<About/>} />
+      <Route path="/products/:id" element={<ProductDetail/>} />
+      <Route path="/dashboard" element={<DashboardLayout/>}>
+        <Route index element={<Overview/>}/>
+        <Route path="reports" element={<Reports/>}/>
+      </Route>
+      <Route path="*" element={<NotFound/>} />
+    </Routes>
+  );
+}

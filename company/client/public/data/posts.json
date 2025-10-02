@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome post",
+    "content": "This is a sample post loaded from fallback JSON.",
+    "author": "Admin",
+    "createdAt": "2025-09-25T00:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Second post",
+    "content": "Another sample post.",
+    "author": "User",
+    "createdAt": "2025-09-25T01:00:00Z"
+  }
+]

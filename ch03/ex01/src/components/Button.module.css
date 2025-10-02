@@ -1,0 +1,7 @@
+.btn { border:0; border-radius:8px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; }
+.primary { background: var(--color-primary); color: white; }
+.secondary { background: var(--color-secondary); color: white; }
+.sm { padding:6px 10px; font-size:0.875rem; }
+.md { padding:8px 14px; font-size:1rem; }
+.lg { padding:12px 18px; font-size:1.125rem; }
+.disabled { opacity:0.6; pointer-events:none; }

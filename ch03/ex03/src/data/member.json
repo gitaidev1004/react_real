@@ -1,0 +1,12 @@
+[
+  {
+    "id": "user1",
+    "password": "pass1234",
+    "name": "홍길순"
+  },
+  {
+    "id": "user2",
+    "password": "abcd1234",
+    "name": "김기태"
+  }
+]

@@ -1,0 +1,4 @@
+.row { display:flex; gap:var(--spacing-md); flex-wrap:wrap; }
+.col { flex:1 1 0; min-width:220px; }
+.grid-2 { display:grid; grid-template-columns: repeat(2, 1fr); gap: var(--spacing-lg); }
+@media (max-width:600px){ .grid-2 { grid-template-columns:1fr; } }

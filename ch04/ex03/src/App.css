@@ -1,0 +1,6 @@
+.app { font-family: Arial, sans-serif; padding:20px; max-width:900px; margin:40px auto; }
+.header { padding:12px; border-radius:8px; margin-bottom:16px; }
+.header.light { background:#f0f0f0; color:#333; }
+.header.dark { background:#333; color:#f0f0f0; }
+.card { background:#fff; padding:12px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); margin-bottom:12px; }
+button { padding:8px 12px; border-radius:6px; border:none; background:#2274e1; color:#fff; cursor:pointer; }

@@ -1,0 +1,6 @@
+@import './tokens.css';
+:root { font-size: var(--font-baseSize); }
+html,body,#root { height:100%; margin:0; }
+body { font-family: var(--font-family); background: var(--color-neutral-100); color: var(--color-neutral-900); }
+[data-theme='dark'] body { background: var(--color-neutral-100); color: var(--color-neutral-900); }
+.container { max-width:1200px; margin:0 auto; padding:0 var(--spacing-md); }

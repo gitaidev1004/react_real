@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "name": "Widget A",
+    "price": 19900,
+    "description": "A useful widget",
+    "stock": 10
+  }
+]
